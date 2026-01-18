@@ -16,7 +16,7 @@ import (
 )
 
 var (
-	trustedBuilderRepository  = "slsa-framework/slsa-github-generator"
+	trustedBuilderRepository  = "dino10bit/slsa-github-generator"
 	e2eTestRepository         = "slsa-framework/example-package"
 	jReleaserActionRepository = "jreleaser/release-action"
 	certOidcIssuer            = "https://token.actions.githubusercontent.com"
